@@ -1,8 +1,9 @@
 /* Treści są generowane przez AI na podstawie promptów Vincenque (https://github.com/Vincenque) */
 
+/* Panel dziedziczy klasy wiersza Allegro z display: flex, dlatego blok wymaga !important */
 .precyzyjny-filtr-kontener {
     width: 100%;
-    display: block;
+    display: block !important;
     margin-top: 8px;
 }
 
