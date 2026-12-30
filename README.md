@@ -14,12 +14,24 @@ Rozszerzenie do przeglądarki Chrome (Manifest V3) zaprojektowane jako uzupełni
 
 ## Sposób użycia
 
-1. Zainstaluj rozszerzenie w przeglądarce Chrome (lub przeglądarce opartej na Chromium).
+1. Zainstaluj rozszerzenie w przeglądarce Chrome (lub przeglądarce opartej na Chromium). Na Macu możesz też [wypróbować je w Safari](#safari-na-macu-eksperymentalnie).
 2. Otwórz listę produktów w serwisie Allegro.pl.
 3. W lewym panelu filtrów wybierz opcję **Własny precyzyjny zakres** w sekcji **Ocena produktu** (lub skorzystaj z sekcji zastępczej **Ocena produktu (Własny zakres)**).
 4. Wpisz docelowy zakres ocen i opcjonalnie zaznacz pole **Min. liczba opinii**, podając próg.
 5. Kliknij **Zastosuj filtry**, aby przefiltrować listę i automatycznie doczytać pasujące oferty.
 6. Aby tymczasowo przywrócić oryginalny widok Allegro, wyłącz rozszerzenie suwakiem w górnym pasku strony lub po kliknięciu ikony wtyczki.
+
+## Safari na Macu (eksperymentalnie)
+
+Safari wczytuje ten sam kod, bez Xcode i bez konta deweloperskiego Apple:
+
+1. Pobierz repozytorium (**Code → Download ZIP**) i rozpakuj je.
+2. W **Safari → Ustawienia → Zaawansowane** włącz **Pokaż funkcje dla deweloperów www**. Jeśli widzisz już kartę **Deweloper**, pomiń ten krok.
+3. W **Ustawienia → Deweloper** kliknij **Dodaj rozszerzenie tymczasowe…** i wskaż folder z plikiem `manifest.json`.
+4. W **Ustawienia → Rozszerzenia** włącz **Precyzyjne Filtrowanie dla Allegro**.
+5. Otwórz Allegro.pl, kliknij ikonę rozszerzenia na pasku narzędzi, zezwól na dostęp do tej witryny i odśwież stronę.
+
+Safari usuwa rozszerzenie tymczasowe po zamknięciu przeglądarki lub po 24 godzinach.
 
 ## Prywatność
 
