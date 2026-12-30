@@ -383,6 +383,7 @@ function pobierzKolejnaStrone() {
     let ocenaDo;
     let liczbaOpinii;
     let sprawdzajOpinie;
+    let czyFiltrAktywny;
 
     if (czyTrwaPobieranieKolejnejStrony || czyOsiagnietoKoniecStron) {
         return;
@@ -398,6 +399,7 @@ function pobierzKolejnaStrone() {
     ocenaDo = parseFloat(document.getElementById("zakres-ocena-do").value.replace(",", ".")) || 5;
     liczbaOpinii = parseInt(document.getElementById("wymagane-opinie").value) || 0;
     sprawdzajOpinie = document.getElementById("weryfikuj-opinie").checked;
+    czyFiltrAktywny = sessionStorage.getItem("wlasnyFiltrAktywny") === "tak";
 
     urlKolejnejStrony = new URL(window.location.href);
     urlKolejnejStrony.searchParams.set("p", numerBiezacejStrony);
@@ -437,6 +439,12 @@ function pobierzKolejnaStrone() {
 
                 (podArtykuly.length > 0) ? podArtykuly.forEach(function(pojedynczyArtykul) {
                     let elementOcenyNowej;
+
+                    // Bez włączonego filtra doczytujemy wszystkie oferty, także te bez oceny
+                    if (!czyFiltrAktywny) {
+                        czyZostawicKomorke = true;
+                        return;
+                    }
                     
                     elementOcenyNowej = pojedynczyArtykul.querySelector('[aria-label*="na 5"]');
                     
